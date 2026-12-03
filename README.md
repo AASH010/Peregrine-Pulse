@@ -88,7 +88,7 @@ Actual progress is computed from the task statuses in [`PROJECT_PLAN.md`](PROJEC
 
 **Actual progress:** 0 of 81 core tasks done (0.0%). Optional tasks: 0 of 2.
 
-**Commit activity** (separate metric): n/a — computed on GitHub.
+**Commit activity** (separate metric): 1 commits in the last 7 days, 1 in total. A commit never completes a task.
 
 <details>
 <summary>Progress by concept</summary>
