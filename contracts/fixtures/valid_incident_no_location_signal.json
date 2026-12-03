@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.2.0",
+  "incident_id": "inc-0002-demo",
+  "created_at": "2026-12-02T10:20:00Z",
+  "status": "RECEIVED",
+  "category": "fire",
+  "location": { "method": "unknown", "estimate": null, "confidence": null, "timestamp": "2026-12-02T10:20:00Z" },
+  "simulated": true
+}

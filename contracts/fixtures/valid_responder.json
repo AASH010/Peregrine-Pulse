@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.2.0",
+  "responder_id": "sim-resp-01",
+  "name": "Simulated medical unit 1",
+  "capabilities": ["medical_assistance"],
+  "availability": "available",
+  "location": { "latitude": 39.9935, "longitude": -0.0675 },
+  "updated_at": "2026-12-02T10:00:00Z",
+  "simulated": true
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": "0.2.0",
+  "incident_id": "inc-0003-demo",
+  "created_at": "2026-12-02T10:25:00Z",
+  "status": "RECEIVED",
+  "category": "medical",
+  "simulated": true
+}

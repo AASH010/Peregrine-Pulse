@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.2.0",
+  "responder_id": "sim-resp-02",
+  "name": "Simulated unit 2",
+  "capabilities": ["fire_response"],
+  "availability": "maybe",
+  "location": { "latitude": 39.9935, "longitude": -0.0675 },
+  "updated_at": "2026-12-02T10:00:00Z",
+  "simulated": true
+}

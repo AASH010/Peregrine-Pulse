@@ -1,0 +1,13 @@
+{
+  "schema_version": "0.2.0",
+  "event_id": "evt-0001-demo",
+  "incident_id": "inc-0001-demo",
+  "occurred_at": "2026-12-02T10:16:35Z",
+  "type": "TIMEOUT",
+  "from_status": "DISPATCHED",
+  "to_status": null,
+  "evidence": "no acknowledgment before timeout_at",
+  "actor": "system",
+  "details": { "dispatch_id": "dsp-0001-demo", "attempt": 1 },
+  "simulated": true
+}

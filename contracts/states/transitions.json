@@ -1,0 +1,50 @@
+{
+  "version": "0.2.0",
+  "description": "Status model, draft (task CON-01). One chain of statuses for the dispatch lifecycle; TIMEOUT and ESCALATED are explicit events, not statuses. A status may only be shown when its evidence exists: SENT is not DELIVERED, DELIVERED is not ACKNOWLEDGED, ACKNOWLEDGED is not ACCEPTED.",
+  "statuses": ["RECEIVED", "TRIAGED", "DISPATCHED", "DELIVERED", "ACKNOWLEDGED", "ACCEPTED", "DECLINED", "ARRIVED", "CLOSED"],
+  "initial": "RECEIVED",
+  "terminal": ["CLOSED"],
+  "semantics": {
+    "DISPATCHED": "The request was sent to a responder. It is SENT, not delivered.",
+    "DELIVERED": "Delivery was confirmed. Optional: not every channel can confirm delivery.",
+    "ACKNOWLEDGED": "The responder confirmed that they saw the request. It is not an acceptance.",
+    "ACCEPTED": "The responder agreed to respond.",
+    "DECLINED": "The responder refused; the incident returns to triage.",
+    "ARRIVED": "Arrival was reported.",
+    "CLOSED": "The incident ended; a closure reason is recorded."
+  },
+  "transitions": {
+    "RECEIVED": ["TRIAGED", "CLOSED"],
+    "TRIAGED": ["DISPATCHED", "CLOSED"],
+    "DISPATCHED": ["DELIVERED", "ACKNOWLEDGED", "TRIAGED", "CLOSED"],
+    "DELIVERED": ["ACKNOWLEDGED", "TRIAGED", "CLOSED"],
+    "ACKNOWLEDGED": ["ACCEPTED", "DECLINED", "TRIAGED", "CLOSED"],
+    "ACCEPTED": ["ARRIVED", "CLOSED"],
+    "DECLINED": ["TRIAGED", "CLOSED"],
+    "ARRIVED": ["CLOSED"],
+    "CLOSED": []
+  },
+  "evidence_required": {
+    "RECEIVED": "incident_record",
+    "TRIAGED": "decision_record",
+    "DISPATCHED": "dispatch_record",
+    "DELIVERED": "delivery_confirmation",
+    "ACKNOWLEDGED": "responder_ack",
+    "ACCEPTED": "responder_accept",
+    "DECLINED": "responder_decline",
+    "ARRIVED": "arrival_report",
+    "CLOSED": "closure_record"
+  },
+  "events": {
+    "TIMEOUT": {
+      "description": "No evidence for the next status arrived before the dispatch attempt's timeout_at. A bounded retry creates a new dispatch attempt; the status does not change by itself.",
+      "applies_to": ["DISPATCHED", "DELIVERED", "ACKNOWLEDGED"],
+      "status_effect": null
+    },
+    "ESCALATED": {
+      "description": "Retries are exhausted or an operator escalated. The incident returns to triage for the next candidate or an operator decision.",
+      "applies_to": ["DISPATCHED", "DELIVERED", "ACKNOWLEDGED"],
+      "status_effect": "TRIAGED"
+    }
+  }
+}

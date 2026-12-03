@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.2.0",
+  "incident_id": "inc-0004-demo",
+  "created_at": "2026-12-02T10:30:00Z",
+  "status": "RECEIVED",
+  "category": "medical",
+  "location": { "method": "gps", "estimate": { "latitude": 39.99, "longitude": -0.07 }, "confidence": 1.4, "timestamp": "2026-12-02T10:30:00Z" },
+  "simulated": true
+}

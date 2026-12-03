@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.2.0",
+  "dispatch_id": "dsp-0001-demo",
+  "incident_id": "inc-0001-demo",
+  "responder_id": "sim-resp-01",
+  "attempt": 1,
+  "idempotency_key": "inc-0001-demo:sim-resp-01:1",
+  "status": "DISPATCHED",
+  "sent_at": "2026-12-02T10:15:35Z",
+  "timeout_at": "2026-12-02T10:16:35Z",
+  "delivered_at": null,
+  "acknowledged_at": null,
+  "responded_at": null,
+  "simulated": true
+}

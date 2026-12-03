@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.2.0",
+  "incident_id": "inc-0001-demo",
+  "decided_at": "2026-12-02T10:15:31Z",
+  "policy_version": "baseline-0.1",
+  "priority": "high",
+  "risk_score": 0.78,
+  "reasons": [],
+  "missing_data": [],
+  "location_confidence": 0.62,
+  "candidates": [],
+  "excluded": [],
+  "simulated": true
+}

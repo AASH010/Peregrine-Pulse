@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.2.0",
+  "incident_id": "inc-0005-demo",
+  "created_at": "2026-12-02T10:35:00Z",
+  "status": "RECEIVED",
+  "category": "security",
+  "location": { "method": "manual", "estimate": null, "confidence": null, "timestamp": "2026-12-02T10:35:00Z" },
+  "simulated": "yes"
+}

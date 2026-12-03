@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.2.0",
+  "event_id": "evt-0002-demo",
+  "incident_id": "inc-0001-demo",
+  "occurred_at": "2026-12-02T10:16:35Z",
+  "type": "DELIVERED_MAYBE",
+  "actor": "system",
+  "simulated": true
+}

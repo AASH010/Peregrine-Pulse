@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.2.0",
+  "incident_id": "inc-0001-demo",
+  "created_at": "2026-12-02T10:15:30Z",
+  "status": "RECEIVED",
+  "category": "medical",
+  "people_affected": 1,
+  "person_responsive": "no",
+  "hazards": ["smoke"],
+  "description": "Synthetic demo incident.",
+  "location": {
+    "method": "wifi_fingerprint",
+    "estimate": { "latitude": 39.9930, "longitude": -0.0680, "floor": 2, "building_id": "B1" },
+    "confidence": 0.62,
+    "uncertainty_m": 8.5,
+    "timestamp": "2026-12-02T10:15:28Z"
+  },
+  "simulated": true
+}

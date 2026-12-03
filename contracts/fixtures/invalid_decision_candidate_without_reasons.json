@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.2.0",
+  "incident_id": "inc-0001-demo",
+  "decided_at": "2026-12-02T10:15:31Z",
+  "policy_version": "baseline-0.1",
+  "priority": "medium",
+  "risk_score": 0.4,
+  "reasons": ["rule 3 matched"],
+  "missing_data": [],
+  "location_confidence": null,
+  "candidates": [{ "responder_id": "sim-resp-01", "rank": 1, "score": 0.5, "components": { "proximity": 0.5 } }],
+  "excluded": [],
+  "simulated": true
+}

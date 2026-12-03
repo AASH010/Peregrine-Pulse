@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.2.0",
+  "incident_id": "inc-0001-demo",
+  "decided_at": "2026-12-02T10:15:31Z",
+  "policy_version": "baseline-0.1",
+  "priority": "high",
+  "risk_score": 0.78,
+  "reasons": ["person is not responsive", "medical category"],
+  "missing_data": ["people_affected"],
+  "location_confidence": 0.62,
+  "candidates": [
+    {
+      "responder_id": "sim-resp-01",
+      "rank": 1,
+      "score": 0.91,
+      "components": { "proximity": 0.5, "capability_match": 0.3, "availability": 0.11 },
+      "reasons": ["closest eligible responder", "has the required capability"]
+    }
+  ],
+  "excluded": [{ "responder_id": "sim-resp-02", "reason": "unavailable (offline)" }],
+  "simulated": true
+}

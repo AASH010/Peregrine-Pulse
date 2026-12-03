@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+platform/dashboard/dist/
+
+# External datasets are downloaded locally, never committed (see data/README.md)
+data/external/*
+!data/external/.gitkeep
+
+# Experiment outputs that are not part of the recorded results
+experiments/results/tmp/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
